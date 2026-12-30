@@ -9,7 +9,7 @@ project "QuadTree"
 
     defines
     {
-        
+        'LOG_DIRECTORY="%{logdir}"'
     }
 
     files

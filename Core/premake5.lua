@@ -16,7 +16,10 @@ project "Core"
 
     includedirs 
     {
-        "include"
+        "include",
+        "include/logger",
+
+        "%{vendorDir.spdlog}/include"
     }
 
     links 
